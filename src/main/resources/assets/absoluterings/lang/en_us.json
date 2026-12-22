@@ -1,0 +1,23 @@
+{
+ "item.absoluterings.time_ring": "Time Ring",
+ "item.absoluterings.space_ring": "Space Ring",
+ "item.absoluterings.sun_ring": "Sun Ring",
+ "item.absoluterings.moon_ring": "Moon Ring",
+ "item.absoluterings.fortune_ring": "Fortune Ring",
+ "item.absoluterings.calamity_ring": "Calamity Ring",
+ "item.absoluterings.evil_ring": "Evil Ring",
+ "item.absoluterings.creation_ring": "Creation Ring",
+ "item.absoluterings.destruction_ring": "Destruction Ring",
+ "item.absoluterings.life_ring": "Life Ring",
+ "item.absoluterings.death_ring": "Death Ring",
+ "item.absoluterings.fate_ring": "Fate Ring",
+ "item.absoluterings.void_ring": "Void Ring",
+ "item.absoluterings.causality_ring": "Causality Ring",
+ "itemGroup.absoluterings": "The 14 Absolute Rings",
+ "key.categories.absoluterings": "The 14 Absolute Rings",
+ "gui.absoluterings.rings": "Rings",
+ "gui.absoluterings.left": "Left",
+ "gui.absoluterings.right": "Right",
+ "key.absoluterings.open_rings": "Open ring hands",
+ "key.absoluterings.cast": "Casting gesture"
+}

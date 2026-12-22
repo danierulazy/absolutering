@@ -1,0 +1,23 @@
+{
+ "item.absoluterings.time_ring": "Cincin Time",
+ "item.absoluterings.space_ring": "Cincin Space",
+ "item.absoluterings.sun_ring": "Cincin Sun",
+ "item.absoluterings.moon_ring": "Cincin Moon",
+ "item.absoluterings.fortune_ring": "Cincin Fortune",
+ "item.absoluterings.calamity_ring": "Cincin Calamity",
+ "item.absoluterings.evil_ring": "Cincin Evil",
+ "item.absoluterings.creation_ring": "Cincin Creation",
+ "item.absoluterings.destruction_ring": "Cincin Destruction",
+ "item.absoluterings.life_ring": "Cincin Life",
+ "item.absoluterings.death_ring": "Cincin Death",
+ "item.absoluterings.fate_ring": "Cincin Fate",
+ "item.absoluterings.void_ring": "Cincin Void",
+ "item.absoluterings.causality_ring": "Cincin Causality",
+ "itemGroup.absoluterings": "The 14 Absolute Rings",
+ "key.categories.absoluterings": "The 14 Absolute Rings",
+ "gui.absoluterings.rings": "Cincin",
+ "gui.absoluterings.left": "Kiri",
+ "gui.absoluterings.right": "Kanan",
+ "key.absoluterings.open_rings": "Buka GUI cincin",
+ "key.absoluterings.cast": "Gestur merapal"
+}

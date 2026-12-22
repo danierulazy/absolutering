@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.absoluterings.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "absoluterings.refmap.json",
+  "client": ["PlayerModelMixin", "ItemInHandRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
